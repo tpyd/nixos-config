@@ -12,6 +12,7 @@
             # Development
             alacritty
             btop
+            cargo
             codex
             fastfetch
             fd
@@ -23,7 +24,6 @@
             nerd-fonts.ubuntu-mono
             nh
             ripgrep
-            rustup
             tmux
             tree-sitter
             uv
