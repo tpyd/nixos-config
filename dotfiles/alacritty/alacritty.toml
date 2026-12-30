@@ -30,6 +30,7 @@ size = 16
 [keyboard]
 bindings = [
     { key = "Enter", mods = "Control", action = "ToggleFullscreen" },
+    { key = "Enter", mods = "Alt", action = "ToggleFullscreen" },
     { key = "F11", action = "ToggleFullscreen" },
 ]
 
