@@ -3,4 +3,5 @@ name = "tpyd"
 email = "112725276+tpyd@users.noreply.github.com"
 
 [ui]
+diff-formatter = "difft"
 editor = "nvim"

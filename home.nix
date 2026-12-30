@@ -14,6 +14,7 @@
             btop
             cargo
             codex
+            difftastic
             fastfetch
             fd
             fzf
