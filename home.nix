@@ -59,6 +59,7 @@
             "git/config".source = ./dotfiles/git/config;
             "jj/config.toml".source = ./dotfiles/jj/config.toml;
             "nvim/init.lua".source = ./dotfiles/nvim/init.lua;
+            "nvim/plugin/align.lua".source = ./dotfiles/nvim/plugin/align.lua;
             "nvim/nvim-pack-lock.json".source = ./dotfiles/nvim/nvim-pack-lock.json;
             "tmux/tmux.conf".source = ./dotfiles/tmux/tmux.conf;
         };

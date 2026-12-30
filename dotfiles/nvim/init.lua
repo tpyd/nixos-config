@@ -35,6 +35,13 @@ vim.api.nvim_create_autocmd("BufEnter", {
     end,
 })
 
+-- Keep messages and tracebacks after exit
+if vim.o.verbosefile == "" then
+    local dir = vim.fn.stdpath("log") .. "/messages"
+    vim.fn.mkdir(dir, "p", 448) -- 0700
+    vim.o.verbosefile = ("%s/%s-%d.log"):format(dir, os.date("%Y-%m-%d_%H-%M-%S"), vim.fn.getpid())
+end
+
 vim.pack.add({
     "https://github.com/ellisonleao/gruvbox.nvim",
     "https://github.com/ibhagwan/fzf-lua",
